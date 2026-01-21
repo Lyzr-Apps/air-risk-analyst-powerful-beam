@@ -1,0 +1,78 @@
+{
+  "agent_name": "Underwriting Coordinator",
+  "agent_id": "6970008c1d92f5e2dd227ebb",
+  "test_message": "{\"model\": \"Boeing 777-300ER\", \"registration\": \"N12345\", \"manufactureYear\": 2015, \"flightHours\": 45000, \"operator\": \"United Airlines\", \"usageType\": \"Passenger\"}",
+  "expected_purpose": "manager",
+  "timestamp": "2026-01-20T22:27:15.821755",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "overall_risk_score": 38,
+      "overall_risk_level": "LOW",
+      "coverage_recommendation": "APPROVE",
+      "underwriting_decision": {
+        "decision": "Standard approval for hull and liability coverage at requested limits. Financial risk is mitigated by recommending robust reinsurance and periodic adequacy review.",
+        "conditions": [
+          "Strict adherence to all open Airworthiness Directives and service bulletins (especially AD 2023-12-05 and AD 2024-02-09)",
+          "Completion of pending mandatory modification SB 777-54-0062 within regulatory window",
+          "Documented completion of next scheduled heavy maintenance check",
+          "Maintenance of liability limits no less than USD 1.5B"
+        ],
+        "premium_recommendation": 750000,
+        "coverage_limits": {
+          "hull": 70000000,
+          "liability": 1500000000
+        },
+        "exclusions": [
+          "Losses arising from non-compliance with ADs or overdue mandatory modifications",
+          "Coverage not in force during operation into conflict zones not listed as approved"
+        ],
+        "special_terms": [
+          "Reinsurance required for liability exposures exceeding USD 15M retention limit",
+          "Annual review of hull and liability values with adjustment for market volatility"
+        ]
+      },
+      "aggregated_findings": {
+        "technical_risk_summary": "Aircraft is mid-life with excellent model reliability and airworthiness. Monitoring required for certain known issues (landing gear, fuel spar). Maintenance intensity rising but within normal expectations.",
+        "operational_risk_summary": "High hours for age but minimal incident history and strong operator safety. Some exposure to weather/fatigue due to long-haul ops. Operator risk controls remain robust.",
+        "financial_risk_summary": "Hull and liability exposures are high due to aircraft size and usage. Current value USD 70M. Premium adequacy confirmed. Strong need for reinsurance and regular review.",
+        "regulatory_risk_summary": "Minor open ADs and one pending modification remain, all scheduled for timely compliance. Excellent standing with no operational restrictions across all major regulatory jurisdictions.",
+        "market_intelligence_summary": "Insurance market is soft but industry losses are rising. Boeing 777-300ER faces cautious underwriting but finds ample capacity. Pressure on pricing and increased scrutiny on safety/maintenance compliance."
+      },
+      "risk_breakdown": {
+        "technical_score": 28,
+        "operational_score": 27,
+        "financial_score": 63,
+        "regulatory_score": 27,
+        "market_score": 45
+      },
+      "key_concerns": [
+        "Completion of open ADs and mandatory modifications",
+        "Rising maintenance demands with fleet age and hours",
+        "High liability exposure, especially in catastrophic loss scenarios",
+        "Potential premium increases if industry loss trends continue"
+      ],
+      "recommendations": [
+        "Continue robust compliance and maintenance management",
+        "Ensure reinsurance arrangements are in place for catastrophic scenarios",
+        "Annual review of sums insured and premiums for adequacy as market conditions shift",
+        "Maintain up-to-date documentation of AD compliance and modifications"
+      ],
+      "executive_summary": "The Boeing 777-300ER (N12345, 2015) operated by United Airlines for passenger service demonstrates a strong airworthiness, operational, and regulatory risk profile with only minor outstanding compliance items. Financial exposures are substantial but well-mitigated through strong operator controls and reinsurance. The current market provides favorable terms, though rising loss trends may impact future premiums. Standard hull and liability coverage is recommended, subject to continuous compliance and robust risk management practices. Overall risk is low, conditional on continued vigilance in technical, regulatory, and financial oversight."
+    },
+    "metadata": {
+      "agent_name": "Underwriting Coordinator",
+      "timestamp": "2024-06-17T12:23:00Z",
+      "sub_agents_consulted": [
+        "Technical Risk Agent",
+        "Operational Risk Agent",
+        "Financial Exposure Agent",
+        "Regulatory Compliance Agent",
+        "Market Intelligence Agent"
+      ]
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"overall_risk_score\": 38,\n    \"overall_risk_level\": \"LOW\",\n    \"coverage_recommendation\": \"APPROVE\",\n    \"underwriting_decision\": {\n      \"decision\": \"Standard approval for hull and liability coverage at requested limits. Financial risk is mitigated by recommending robust reinsurance and periodic adequacy review.\",\n      \"conditions\": [\n        \"Strict adherence to all open Airworthiness Directives and service bulletins (especially AD 2023-12-05 and AD 2024-02-09)\",\n        \"Completion of pending mandatory modification SB 777-54-0062 within regulatory window\",\n        \"Documented completion of next scheduled heavy maintenance check\",\n        \"Maintenance of liability limits no less than USD 1.5B\"\n      ],\n      \"premium_recommendation\": 750000,\n      \"coverage_limits\": {\n        \"hull\": 70000000,\n        \"liability\": 1500000000\n      },\n      \"exclusions\": [\n        \"Losses arising from non-compliance with ADs or overdue mandatory modifications\",\n        \"Coverage not in force during operation into conflict zones not listed as approved\"\n      ],\n      \"special_terms\": [\n        \"Reinsurance required for liability exposures exceeding USD 15M retention limit\",\n        \"Annual review of hull and liability values with adjustment for market volatility\"\n      ]\n    },\n    \"aggregated_findings\": {\n      \"technical_risk_summary\": \"Aircraft is mid-life with excellent model reliability and airworthiness. Monitoring required for certain known issues (landing gear, fuel spar). Maintenance intensity rising but within normal expectations.\",\n      \"operational_risk_summary\": \"High hours for age but minimal incident history and strong operator safety. Some exposure to weather/fatigue due to long-haul ops. Operator risk controls remain robust.\",\n      \"financial_risk_summary\": \"Hull and liability exposures are high due to aircraft size and usage. Current value USD 70M. Premium adequacy confirmed. Strong need for reinsurance and regular review.\",\n      \"regulatory_risk_summary\": \"Minor open ADs and one pending modification remain, all scheduled for timely compliance. Excellent standing with no operational restrictions across all major regulatory jurisdictions.\",\n      \"market_intelligence_summary\": \"Insurance market is soft but industry losses are rising. Boeing 777-300ER faces cautious underwriting but finds ample capacity. Pressure on pricing and increased scrutiny on safety/maintenance compliance.\"\n    },\n    \"risk_breakdown\": {\n      \"technical_score\": 28,\n      \"operational_score\": 27,\n      \"financial_score\": 63,\n      \"regulatory_score\": 27,\n      \"market_score\": 45\n    },\n    \"key_concerns\": [\n      \"Completion of open ADs and mandatory modifications\",\n      \"Rising maintenance demands with fleet age and hours\",\n      \"High liability exposure, especially in catastrophic loss scenarios\",\n      \"Potential premium increases if industry loss trends continue\"\n    ],\n    \"recommendations\": [\n      \"Continue robust compliance and maintenance management\",\n      \"Ensure reinsurance arrangements are in place for catastrophic scenarios\",\n      \"Annual review of sums insured and premiums for adequacy as market conditions shift\",\n      \"Maintain up-to-date documentation of AD compliance and modifications\"\n    ],\n    \"executive_summary\": \"The Boeing 777-300ER (N12345, 2015) operated by United Airlines for passenger service demonstrates a strong airworthiness, operational, and regulatory risk profile with only minor outstanding compliance items. Financial exposures are substantial but well-mitigated through strong operator controls and reinsurance. The current market provides favorable terms, though rising loss trends may impact future premiums. Standard hull and liability coverage is recommended, subject to continuous compliance and robust risk management practices. Overall risk is low, conditional on continued vigilance in technical, regulatory, and financial oversight.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Underwriting Coordinator\",\n    \"timestamp\": \"2024-06-17T12:23:00Z\",\n    \"sub_agents_consulted\": [\n      \"Technical Risk Agent\",\n      \"Operational Risk Agent\",\n      \"Financial Exposure Agent\",\n      \"Regulatory Compliance Agent\",\n      \"Market Intelligence Agent\"\n    ]\n  }\n}"
+}

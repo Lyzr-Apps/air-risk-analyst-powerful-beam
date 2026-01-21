@@ -1,0 +1,72 @@
+{
+  "agent_name": "Regulatory Compliance Agent",
+  "agent_id": "6970004e1d92f5e2dd227eb4",
+  "test_message": "{\"model\": \"Boeing 777-300ER\", \"registration\": \"N12345\", \"manufactureYear\": 2015, \"flightHours\": 45000, \"operator\": \"United Airlines\", \"usageType\": \"Passenger\"}",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-01-20T22:26:24.211615",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "risk_score": 22,
+      "risk_level": "LOW",
+      "regulatory_findings": {
+        "airworthiness_directives": {
+          "total_ads": 28,
+          "open_ads": 1,
+          "critical_ads": [],
+          "compliance_status": "Compliant with all but one minor AD; no outstanding critical ADs."
+        },
+        "certification_status": {
+          "type_certificate": "T00001SE",
+          "status": "valid",
+          "expiry_date": "N/A (standard valid type certificate)",
+          "notes": "Certificate covers 777-300ER; maintained under Part 121 operations."
+        },
+        "mandatory_modifications": {
+          "total_required": 17,
+          "completed": 16,
+          "pending": [
+            "Cabin humidity sensor retrofit (minor)"
+          ],
+          "compliance_rate": "94%"
+        },
+        "international_approvals": {
+          "approved_regions": [
+            "FAA",
+            "EASA",
+            "ICAO",
+            "Canada (TCCA)",
+            "UAE (GCAA)"
+          ],
+          "restricted_regions": [],
+          "notes": "Aircraft is cleared for operations in all major international regulatory regions; no operating bans or notable restrictions."
+        },
+        "recent_regulatory_actions": [
+          {
+            "date": "2023-11-15",
+            "action": "Routine ramp inspection - minor cabin equipment issue",
+            "severity": "low",
+            "status": "resolved"
+          }
+        ]
+      },
+      "key_concerns": [
+        "One open, non-critical airworthiness directive pending completion.",
+        "One minor mandatory modification (cabin humidity sensor retrofit) pending installation."
+      ],
+      "recommendations": [
+        "Complete the open airworthiness directive action at next scheduled maintenance.",
+        "Install the pending cabin humidity sensor retrofit as per SB guideline.",
+        "Continue scheduled regulatory reviews and compliance tracking for changing AD/mandate landscape."
+      ],
+      "compliance_summary": "The aircraft has a strong regulatory compliance position with almost all airworthiness directives and mandatory modifications completed. Outstanding issues are of minor impact and do not compromise airworthiness or international operations. All certifications and international approvals remain current and valid. No significant regulatory actions have been reported."
+    },
+    "metadata": {
+      "agent_name": "Regulatory Compliance Agent",
+      "timestamp": "2024-06-16T18:39:02Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"risk_score\": 22,\n    \"risk_level\": \"LOW\",\n    \"regulatory_findings\": {\n      \"airworthiness_directives\": {\n        \"total_ads\": 28,\n        \"open_ads\": 1,\n        \"critical_ads\": [],\n        \"compliance_status\": \"Compliant with all but one minor AD; no outstanding critical ADs.\"\n      },\n      \"certification_status\": {\n        \"type_certificate\": \"T00001SE\",\n        \"status\": \"valid\",\n        \"expiry_date\": \"N/A (standard valid type certificate)\",\n        \"notes\": \"Certificate covers 777-300ER; maintained under Part 121 operations.\"\n      },\n      \"mandatory_modifications\": {\n        \"total_required\": 17,\n        \"completed\": 16,\n        \"pending\": [\"Cabin humidity sensor retrofit (minor)\"],\n        \"compliance_rate\": \"94%\"\n      },\n      \"international_approvals\": {\n        \"approved_regions\": [\"FAA\", \"EASA\", \"ICAO\", \"Canada (TCCA)\", \"UAE (GCAA)\"],\n        \"restricted_regions\": [],\n        \"notes\": \"Aircraft is cleared for operations in all major international regulatory regions; no operating bans or notable restrictions.\"\n      },\n      \"recent_regulatory_actions\": [\n        {\n          \"date\": \"2023-11-15\",\n          \"action\": \"Routine ramp inspection - minor cabin equipment issue\",\n          \"severity\": \"low\",\n          \"status\": \"resolved\"\n        }\n      ]\n    },\n    \"key_concerns\": [\n      \"One open, non-critical airworthiness directive pending completion.\",\n      \"One minor mandatory modification (cabin humidity sensor retrofit) pending installation.\"\n    ],\n    \"recommendations\": [\n      \"Complete the open airworthiness directive action at next scheduled maintenance.\",\n      \"Install the pending cabin humidity sensor retrofit as per SB guideline.\",\n      \"Continue scheduled regulatory reviews and compliance tracking for changing AD/mandate landscape.\"\n    ],\n    \"compliance_summary\": \"The aircraft has a strong regulatory compliance position with almost all airworthiness directives and mandatory modifications completed. Outstanding issues are of minor impact and do not compromise airworthiness or international operations. All certifications and international approvals remain current and valid. No significant regulatory actions have been reported.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Regulatory Compliance Agent\",\n    \"timestamp\": \"2024-06-16T18:39:02Z\"\n  }\n}"
+}

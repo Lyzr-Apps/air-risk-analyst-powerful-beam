@@ -1,0 +1,197 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Aircraft Data Input",
+        "nodeCategory": "input",
+        "position": { "x": 100, "y": 300 }
+      },
+      {
+        "id": "underwriting_coordinator",
+        "type": "Agent",
+        "label": "Underwriting Coordinator",
+        "nodeCategory": "agent",
+        "agentId": "6970008c1d92f5e2dd227ebb",
+        "agentType": "manager",
+        "position": { "x": 400, "y": 300 }
+      },
+      {
+        "id": "technical_risk_agent",
+        "type": "Agent",
+        "label": "Technical Risk Agent",
+        "nodeCategory": "agent",
+        "agentId": "696ffff9d6d0dcaec11157ff",
+        "agentType": "sub-agent",
+        "position": { "x": 700, "y": 100 }
+      },
+      {
+        "id": "operational_risk_agent",
+        "type": "Agent",
+        "label": "Operational Risk Agent",
+        "nodeCategory": "agent",
+        "agentId": "697000151d92f5e2dd227eb2",
+        "agentType": "sub-agent",
+        "position": { "x": 700, "y": 200 }
+      },
+      {
+        "id": "financial_exposure_agent",
+        "type": "Agent",
+        "label": "Financial Exposure Agent",
+        "nodeCategory": "agent",
+        "agentId": "69700034d6d0dcaec1115802",
+        "agentType": "sub-agent",
+        "position": { "x": 700, "y": 300 }
+      },
+      {
+        "id": "regulatory_compliance_agent",
+        "type": "Agent",
+        "label": "Regulatory Compliance Agent",
+        "nodeCategory": "agent",
+        "agentId": "6970004e1d92f5e2dd227eb4",
+        "agentType": "sub-agent",
+        "position": { "x": 700, "y": 400 }
+      },
+      {
+        "id": "market_intelligence_agent",
+        "type": "Agent",
+        "label": "Market Intelligence Agent",
+        "nodeCategory": "agent",
+        "agentId": "6970006ad6d0dcaec111580a",
+        "agentType": "sub-agent",
+        "position": { "x": 700, "y": 500 }
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Underwriting Report",
+        "nodeCategory": "end",
+        "position": { "x": 1000, "y": 300 }
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "underwriting_coordinator"
+      },
+      {
+        "source": "underwriting_coordinator",
+        "target": "technical_risk_agent"
+      },
+      {
+        "source": "underwriting_coordinator",
+        "target": "operational_risk_agent"
+      },
+      {
+        "source": "underwriting_coordinator",
+        "target": "financial_exposure_agent"
+      },
+      {
+        "source": "underwriting_coordinator",
+        "target": "regulatory_compliance_agent"
+      },
+      {
+        "source": "underwriting_coordinator",
+        "target": "market_intelligence_agent"
+      },
+      {
+        "source": "technical_risk_agent",
+        "target": "output_node"
+      },
+      {
+        "source": "operational_risk_agent",
+        "target": "output_node"
+      },
+      {
+        "source": "financial_exposure_agent",
+        "target": "output_node"
+      },
+      {
+        "source": "regulatory_compliance_agent",
+        "target": "output_node"
+      },
+      {
+        "source": "market_intelligence_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "id": "6970008c1d92f5e2dd227ebb",
+      "name": "Underwriting Coordinator",
+      "type": "manager",
+      "description": "Orchestrates five specialized risk agents, distributes aircraft data to each perspective, aggregates analyses into unified underwriting report with overall risk score and coverage recommendation",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "696ffff9d6d0dcaec11157ff",
+        "697000151d92f5e2dd227eb2",
+        "69700034d6d0dcaec1115802",
+        "6970004e1d92f5e2dd227eb4",
+        "6970006ad6d0dcaec111580a"
+      ]
+    },
+    {
+      "id": "696ffff9d6d0dcaec11157ff",
+      "name": "Technical Risk Agent",
+      "type": "sub-agent",
+      "description": "Evaluates aircraft airworthiness including model reliability, age-related degradation, maintenance requirements, known technical issues with Boeing variant, structural integrity factors",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1
+    },
+    {
+      "id": "697000151d92f5e2dd227eb2",
+      "name": "Operational Risk Agent",
+      "type": "sub-agent",
+      "description": "Analyzes operational history including flight hours, cycles, incident/accident history, operator safety record, route risk profiles, usage patterns (cargo/passenger/charter)",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1
+    },
+    {
+      "id": "69700034d6d0dcaec1115802",
+      "name": "Financial Exposure Agent",
+      "type": "sub-agent",
+      "description": "Assesses financial risk including current market valuation, replacement cost, liability exposure limits, loss scenarios, premium adequacy, reinsurance considerations",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1
+    },
+    {
+      "id": "6970004e1d92f5e2dd227eb4",
+      "name": "Regulatory Compliance Agent",
+      "type": "sub-agent",
+      "description": "Reviews regulatory standing including FAA airworthiness directives, certification status, mandatory modifications compliance, international operating approvals, recent regulatory actions",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1
+    },
+    {
+      "id": "6970006ad6d0dcaec111580a",
+      "name": "Market Intelligence Agent",
+      "type": "sub-agent",
+      "description": "Researches current aviation insurance market conditions, comparable risk pricing, industry loss trends, Boeing-specific underwriting considerations, competitive positioning",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-01-20T00:00:00Z",
+    "platform": "Insurance Underwriting Analysis Platform",
+    "version": "1.0.0",
+    "total_agents": 6,
+    "manager_agents": 1,
+    "sub_agents": 5
+  }
+}

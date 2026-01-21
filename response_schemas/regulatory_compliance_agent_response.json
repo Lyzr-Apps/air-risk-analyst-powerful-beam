@@ -1,0 +1,193 @@
+{
+  "agent_name": "Regulatory Compliance Agent",
+  "agent_id": "6970004e1d92f5e2dd227eb4",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes regulatory compliance including FAA airworthiness directives, certification status, mandatory modifications, international approvals, and regulatory actions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "risk_score": "number",
+      "risk_level": "string",
+      "regulatory_findings": {
+        "airworthiness_directives": {
+          "total_ads": "number",
+          "open_ads": "number",
+          "critical_ads": [
+            "any"
+          ],
+          "compliance_status": "string"
+        },
+        "certification_status": {
+          "type_certificate": "string",
+          "status": "string",
+          "expiry_date": "string",
+          "notes": "string"
+        },
+        "mandatory_modifications": {
+          "total_required": "number",
+          "completed": "number",
+          "pending": [
+            "string"
+          ],
+          "compliance_rate": "string"
+        },
+        "international_approvals": {
+          "approved_regions": [
+            "string"
+          ],
+          "restricted_regions": [
+            "any"
+          ],
+          "notes": "string"
+        },
+        "recent_regulatory_actions": [
+          {
+            "date": "string",
+            "action": "string",
+            "severity": "string",
+            "status": "string"
+          }
+        ]
+      },
+      "key_concerns": [
+        "string"
+      ],
+      "recommendations": [
+        "string"
+      ],
+      "compliance_summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "risk_score": 22,
+      "risk_level": "LOW",
+      "regulatory_findings": {
+        "airworthiness_directives": {
+          "total_ads": 28,
+          "open_ads": 1,
+          "critical_ads": [],
+          "compliance_status": "Compliant with all but one minor AD; no outstanding critical ADs."
+        },
+        "certification_status": {
+          "type_certificate": "T00001SE",
+          "status": "valid",
+          "expiry_date": "N/A (standard valid type certificate)",
+          "notes": "Certificate covers 777-300ER; maintained under Part 121 operations."
+        },
+        "mandatory_modifications": {
+          "total_required": 17,
+          "completed": 16,
+          "pending": [
+            "Cabin humidity sensor retrofit (minor)"
+          ],
+          "compliance_rate": "94%"
+        },
+        "international_approvals": {
+          "approved_regions": [
+            "FAA",
+            "EASA",
+            "ICAO",
+            "Canada (TCCA)",
+            "UAE (GCAA)"
+          ],
+          "restricted_regions": [],
+          "notes": "Aircraft is cleared for operations in all major international regulatory regions; no operating bans or notable restrictions."
+        },
+        "recent_regulatory_actions": [
+          {
+            "date": "2023-11-15",
+            "action": "Routine ramp inspection - minor cabin equipment issue",
+            "severity": "low",
+            "status": "resolved"
+          }
+        ]
+      },
+      "key_concerns": [
+        "One open, non-critical airworthiness directive pending completion.",
+        "One minor mandatory modification (cabin humidity sensor retrofit) pending installation."
+      ],
+      "recommendations": [
+        "Complete the open airworthiness directive action at next scheduled maintenance.",
+        "Install the pending cabin humidity sensor retrofit as per SB guideline.",
+        "Continue scheduled regulatory reviews and compliance tracking for changing AD/mandate landscape."
+      ],
+      "compliance_summary": "The aircraft has a strong regulatory compliance position with almost all airworthiness directives and mandatory modifications completed. Outstanding issues are of minor impact and do not compromise airworthiness or international operations. All certifications and international approvals remain current and valid. No significant regulatory actions have been reported."
+    },
+    "metadata": {
+      "agent_name": "Regulatory Compliance Agent",
+      "timestamp": "2024-06-16T18:39:02Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-20T22:26:24.212424",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "risk_score": 22,
+      "risk_level": "LOW",
+      "regulatory_findings": {
+        "airworthiness_directives": {
+          "total_ads": 28,
+          "open_ads": 1,
+          "critical_ads": [],
+          "compliance_status": "Compliant with all but one minor AD; no outstanding critical ADs."
+        },
+        "certification_status": {
+          "type_certificate": "T00001SE",
+          "status": "valid",
+          "expiry_date": "N/A (standard valid type certificate)",
+          "notes": "Certificate covers 777-300ER; maintained under Part 121 operations."
+        },
+        "mandatory_modifications": {
+          "total_required": 17,
+          "completed": 16,
+          "pending": [
+            "Cabin humidity sensor retrofit (minor)"
+          ],
+          "compliance_rate": "94%"
+        },
+        "international_approvals": {
+          "approved_regions": [
+            "FAA",
+            "EASA",
+            "ICAO",
+            "Canada (TCCA)",
+            "UAE (GCAA)"
+          ],
+          "restricted_regions": [],
+          "notes": "Aircraft is cleared for operations in all major international regulatory regions; no operating bans or notable restrictions."
+        },
+        "recent_regulatory_actions": [
+          {
+            "date": "2023-11-15",
+            "action": "Routine ramp inspection - minor cabin equipment issue",
+            "severity": "low",
+            "status": "resolved"
+          }
+        ]
+      },
+      "key_concerns": [
+        "One open, non-critical airworthiness directive pending completion.",
+        "One minor mandatory modification (cabin humidity sensor retrofit) pending installation."
+      ],
+      "recommendations": [
+        "Complete the open airworthiness directive action at next scheduled maintenance.",
+        "Install the pending cabin humidity sensor retrofit as per SB guideline.",
+        "Continue scheduled regulatory reviews and compliance tracking for changing AD/mandate landscape."
+      ],
+      "compliance_summary": "The aircraft has a strong regulatory compliance position with almost all airworthiness directives and mandatory modifications completed. Outstanding issues are of minor impact and do not compromise airworthiness or international operations. All certifications and international approvals remain current and valid. No significant regulatory actions have been reported."
+    },
+    "metadata": {
+      "agent_name": "Regulatory Compliance Agent",
+      "timestamp": "2024-06-16T18:39:02Z"
+    }
+  },
+  "test_passed": true
+}

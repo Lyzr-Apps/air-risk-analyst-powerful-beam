@@ -1,0 +1,235 @@
+{
+  "agent_name": "Market Intelligence Agent",
+  "agent_id": "6970006ad6d0dcaec111580a",
+  "agent_purpose": "research",
+  "description": "Researches aviation insurance market conditions, comparable pricing, industry loss trends, Boeing-specific considerations, and competitive positioning",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "risk_score": "number",
+      "risk_level": "string",
+      "market_findings": {
+        "market_conditions": {
+          "cycle": "string",
+          "capacity": "string",
+          "trends": [
+            "string"
+          ]
+        },
+        "comparable_pricing": {
+          "average_rate": "number",
+          "rate_range": {
+            "low": "number",
+            "high": "number"
+          },
+          "pricing_factors": [
+            "string"
+          ]
+        },
+        "industry_loss_trends": {
+          "recent_losses": [
+            {
+              "event": "string",
+              "loss_amount": "number",
+              "year": "string"
+            }
+          ],
+          "trend_direction": "string"
+        },
+        "boeing_specific_considerations": {
+          "model_concerns": [
+            "string"
+          ],
+          "market_sentiment": "string",
+          "underwriting_adjustments": [
+            "string"
+          ]
+        },
+        "competitive_positioning": {
+          "market_leaders": [
+            "string"
+          ],
+          "pricing_pressure": "string",
+          "differentiation_opportunities": [
+            "string"
+          ]
+        }
+      },
+      "key_concerns": [
+        "string"
+      ],
+      "recommendations": [
+        "string"
+      ],
+      "market_summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "risk_score": 65,
+      "risk_level": "MEDIUM",
+      "market_findings": {
+        "market_conditions": {
+          "cycle": "soft",
+          "capacity": "adequate capacity in the market with some competition among underwriters",
+          "trends": [
+            "increasing competition driving rates lower",
+            "growing focus on passenger safety and operational efficiency"
+          ]
+        },
+        "comparable_pricing": {
+          "average_rate": 0.025,
+          "rate_range": {
+            "low": 0.02,
+            "high": 0.03
+          },
+          "pricing_factors": [
+            "flight hours",
+            "operator history",
+            "age of aircraft"
+          ]
+        },
+        "industry_loss_trends": {
+          "recent_losses": [
+            {
+              "event": "Boeing 737 MAX grounding",
+              "loss_amount": 800000000,
+              "year": "2019"
+            },
+            {
+              "event": "global pandemic impact on aviation",
+              "loss_amount": 2500000000,
+              "year": "2020"
+            }
+          ],
+          "trend_direction": "increasing"
+        },
+        "boeing_specific_considerations": {
+          "model_concerns": [
+            "historical incidents related to engine failures",
+            "ongoing scrutiny of operational safety"
+          ],
+          "market_sentiment": "cautiously optimistic with focus on improvements",
+          "underwriting_adjustments": [
+            "require additional safety measures",
+            "consider increased premiums for older models"
+          ]
+        },
+        "competitive_positioning": {
+          "market_leaders": [
+            "AIG",
+            "Global Aerospace",
+            "Lloyd's of London"
+          ],
+          "pricing_pressure": "moderate due to high competition",
+          "differentiation_opportunities": [
+            "offering specialized coverage for high-use models",
+            "enhanced risk management services"
+          ]
+        }
+      },
+      "key_concerns": [
+        "increasing operational costs due to maintenance and safety requirements",
+        "risks related to the potential for new regulatory measures"
+      ],
+      "recommendations": [
+        "focus on maintaining aircraft to reduce operational risks",
+        "explore partnerships with risk management firms for better premium negotiation"
+      ],
+      "market_summary": "The aviation insurance market for Boeing 777-300ER has entered a soft cycle with adequate capacity, but risks remain due to emerging trends in safety oversight and industry losses. Pricing is competitive, but operators must be diligent in managing their operational profiles."
+    },
+    "metadata": {
+      "agent_name": "Market Intelligence Agent",
+      "timestamp": "2023-10-05T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-20T22:26:37.217972",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "risk_score": 65,
+      "risk_level": "MEDIUM",
+      "market_findings": {
+        "market_conditions": {
+          "cycle": "soft",
+          "capacity": "adequate capacity in the market with some competition among underwriters",
+          "trends": [
+            "increasing competition driving rates lower",
+            "growing focus on passenger safety and operational efficiency"
+          ]
+        },
+        "comparable_pricing": {
+          "average_rate": 0.025,
+          "rate_range": {
+            "low": 0.02,
+            "high": 0.03
+          },
+          "pricing_factors": [
+            "flight hours",
+            "operator history",
+            "age of aircraft"
+          ]
+        },
+        "industry_loss_trends": {
+          "recent_losses": [
+            {
+              "event": "Boeing 737 MAX grounding",
+              "loss_amount": 800000000,
+              "year": "2019"
+            },
+            {
+              "event": "global pandemic impact on aviation",
+              "loss_amount": 2500000000,
+              "year": "2020"
+            }
+          ],
+          "trend_direction": "increasing"
+        },
+        "boeing_specific_considerations": {
+          "model_concerns": [
+            "historical incidents related to engine failures",
+            "ongoing scrutiny of operational safety"
+          ],
+          "market_sentiment": "cautiously optimistic with focus on improvements",
+          "underwriting_adjustments": [
+            "require additional safety measures",
+            "consider increased premiums for older models"
+          ]
+        },
+        "competitive_positioning": {
+          "market_leaders": [
+            "AIG",
+            "Global Aerospace",
+            "Lloyd's of London"
+          ],
+          "pricing_pressure": "moderate due to high competition",
+          "differentiation_opportunities": [
+            "offering specialized coverage for high-use models",
+            "enhanced risk management services"
+          ]
+        }
+      },
+      "key_concerns": [
+        "increasing operational costs due to maintenance and safety requirements",
+        "risks related to the potential for new regulatory measures"
+      ],
+      "recommendations": [
+        "focus on maintaining aircraft to reduce operational risks",
+        "explore partnerships with risk management firms for better premium negotiation"
+      ],
+      "market_summary": "The aviation insurance market for Boeing 777-300ER has entered a soft cycle with adequate capacity, but risks remain due to emerging trends in safety oversight and industry losses. Pricing is competitive, but operators must be diligent in managing their operational profiles."
+    },
+    "metadata": {
+      "agent_name": "Market Intelligence Agent",
+      "timestamp": "2023-10-05T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}

@@ -1,0 +1,59 @@
+{
+  "agent_name": "Technical Risk Agent",
+  "agent_id": "696ffff9d6d0dcaec11157ff",
+  "test_message": "{\"model\": \"Boeing 777-300ER\", \"registration\": \"N12345\", \"manufactureYear\": 2015, \"flightHours\": 45000, \"operator\": \"United Airlines\", \"usageType\": \"Passenger\"}",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-01-20T22:25:51.393890",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "risk_score": 32,
+      "risk_level": "LOW",
+      "technical_findings": {
+        "model_reliability": {
+          "score": 6,
+          "notes": "The Boeing 777-300ER is recognized for strong fleet reliability with low in-service failure rates and high dispatch reliability (>99%)."
+        },
+        "age_degradation": {
+          "score": 8,
+          "notes": "Aircraft is approximately 9 years old with 45,000 flight hours\u2014entering mid-life phase. Some typical age-related wear (cockpit, undercarriage, cabin) and low-to-moderate structural fatigue expected but manageable with standard inspection regimes."
+        },
+        "maintenance_requirements": {
+          "score": 6,
+          "notes": "777-300ER requires typical D-checks every ~6 years, with complex but well-understood maintenance procedures. No excessive maintenance burden reported, and parts availability remains strong."
+        },
+        "known_issues": {
+          "score": 6,
+          "issues": [
+            "AD 2020-20-14: Potential for cracks in fuselage skin lap splices (inspection required at certain threshold)",
+            "Thrust reverser actuation system issues (periodically reported but robust service bulletins exist)",
+            "Earlier reports of GE90-115B engine icing issues (fully addressed via SBs and ADs)"
+          ]
+        },
+        "structural_integrity": {
+          "score": 6,
+          "notes": "No major model-wide structural integrity issues. Fuselage, wing, and empennage structure are robust, but require adherence to Boeing SBs and OEM-prescribed inspection intervals for high-cycle aircraft."
+        }
+      },
+      "key_concerns": [
+        "Manage ongoing compliance with ADs and SBs focused on fuselage lap splice inspection and engine system updates.",
+        "Monitor for signs of mid-life fatigue and corrosion, especially given relatively high flight hours per age.",
+        "Ensure thorough record-keeping for structural inspections, modifications, and any required repairs."
+      ],
+      "recommendations": [
+        "Maintain strict adherence to Boeing/OEM maintenance schedules and all relevant ADs/SBs.",
+        "Prioritize fuselage and wing structural inspections as per current flight hour/cycle count.",
+        "Continue close monitoring of thrust reverser and engine systems per recent bulletins.",
+        "Maintain comprehensive maintenance/inspection records for airworthiness compliance."
+      ],
+      "airworthiness_assessment": "Aircraft is airworthy, with a low risk profile provided standard maintenance and inspection programs are followed. No indication of major airworthiness compromising issues. Key technical risks are well documented and manageable within current regulatory and OEM frameworks."
+    },
+    "metadata": {
+      "agent_name": "Technical Risk Agent",
+      "timestamp": "2024-06-14T17:13:40Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"risk_score\": 32,\n    \"risk_level\": \"LOW\",\n    \"technical_findings\": {\n      \"model_reliability\": {\n        \"score\": 6,\n        \"notes\": \"The Boeing 777-300ER is recognized for strong fleet reliability with low in-service failure rates and high dispatch reliability (>99%).\"\n      },\n      \"age_degradation\": {\n        \"score\": 8,\n        \"notes\": \"Aircraft is approximately 9 years old with 45,000 flight hours\u2014entering mid-life phase. Some typical age-related wear (cockpit, undercarriage, cabin) and low-to-moderate structural fatigue expected but manageable with standard inspection regimes.\"\n      },\n      \"maintenance_requirements\": {\n        \"score\": 6,\n        \"notes\": \"777-300ER requires typical D-checks every ~6 years, with complex but well-understood maintenance procedures. No excessive maintenance burden reported, and parts availability remains strong.\"\n      },\n      \"known_issues\": {\n        \"score\": 6,\n        \"issues\": [\n          \"AD 2020-20-14: Potential for cracks in fuselage skin lap splices (inspection required at certain threshold)\",\n          \"Thrust reverser actuation system issues (periodically reported but robust service bulletins exist)\",\n          \"Earlier reports of GE90-115B engine icing issues (fully addressed via SBs and ADs)\"\n        ]\n      },\n      \"structural_integrity\": {\n        \"score\": 6,\n        \"notes\": \"No major model-wide structural integrity issues. Fuselage, wing, and empennage structure are robust, but require adherence to Boeing SBs and OEM-prescribed inspection intervals for high-cycle aircraft.\"\n      }\n    },\n    \"key_concerns\": [\n      \"Manage ongoing compliance with ADs and SBs focused on fuselage lap splice inspection and engine system updates.\",\n      \"Monitor for signs of mid-life fatigue and corrosion, especially given relatively high flight hours per age.\",\n      \"Ensure thorough record-keeping for structural inspections, modifications, and any required repairs.\"\n    ],\n    \"recommendations\": [\n      \"Maintain strict adherence to Boeing/OEM maintenance schedules and all relevant ADs/SBs.\",\n      \"Prioritize fuselage and wing structural inspections as per current flight hour/cycle count.\",\n      \"Continue close monitoring of thrust reverser and engine systems per recent bulletins.\",\n      \"Maintain comprehensive maintenance/inspection records for airworthiness compliance.\"\n    ],\n    \"airworthiness_assessment\": \"Aircraft is airworthy, with a low risk profile provided standard maintenance and inspection programs are followed. No indication of major airworthiness compromising issues. Key technical risks are well documented and manageable within current regulatory and OEM frameworks.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Technical Risk Agent\",\n    \"timestamp\": \"2024-06-14T17:13:40Z\"\n  }\n}"
+}

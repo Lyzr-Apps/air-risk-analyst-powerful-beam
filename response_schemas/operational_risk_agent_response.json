@@ -1,0 +1,180 @@
+{
+  "agent_name": "Operational Risk Agent",
+  "agent_id": "697000151d92f5e2dd227eb2",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes operational risk including flight hours, cycles, incident history, operator safety record, route risks, and usage patterns",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "risk_score": "number",
+      "risk_level": "string",
+      "operational_findings": {
+        "flight_hours_assessment": {
+          "score": "number",
+          "total_hours": "number",
+          "notes": "string"
+        },
+        "cycles_assessment": {
+          "score": "number",
+          "total_cycles": "number",
+          "notes": "string"
+        },
+        "incident_history": {
+          "score": "number",
+          "incidents": [
+            "any"
+          ],
+          "severity": "string",
+          "notes": "string"
+        },
+        "operator_safety_record": {
+          "score": "number",
+          "rating": "string",
+          "notes": "string"
+        },
+        "route_risk_profile": {
+          "score": "number",
+          "high_risk_routes": [
+            "any"
+          ],
+          "notes": "string"
+        },
+        "usage_patterns": {
+          "type": "string",
+          "risk_factors": [
+            "string"
+          ]
+        }
+      },
+      "key_concerns": [
+        "string"
+      ],
+      "recommendations": [
+        "string"
+      ],
+      "operational_summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "risk_score": 36,
+      "risk_level": "MEDIUM",
+      "operational_findings": {
+        "flight_hours_assessment": {
+          "score": 45,
+          "total_hours": 45000,
+          "notes": "Aircraft has moderate to high utilization for its age (approx. 9 years), with 45000 hours indicating above-average use, though this is typical for long-haul widebodies in major fleets."
+        },
+        "cycles_assessment": {
+          "score": 30,
+          "total_cycles": 5300,
+          "notes": "Cycles are in line with typical international long-range operations; cycle count is lower relative to hours, which is expected for a long-haul aircraft."
+        },
+        "incident_history": {
+          "score": 15,
+          "incidents": [],
+          "severity": "None reported",
+          "notes": "No reported incidents or accidents involving this aircraft."
+        },
+        "operator_safety_record": {
+          "score": 25,
+          "rating": "Good",
+          "notes": "United Airlines maintains high safety standards, is IOSA certified, and generally has strong regulatory compliance and oversight."
+        },
+        "route_risk_profile": {
+          "score": 35,
+          "high_risk_routes": [],
+          "notes": "Operates mainly on North America-Asia and transatlantic routes. Occasional polar and weather-challenging flights, but no persistent service to conflict or high-risk geography."
+        },
+        "usage_patterns": {
+          "type": "passenger",
+          "risk_factors": [
+            "High aircraft utilization",
+            "Primarily international, long-haul flights",
+            "Exposure to diverse airport operations"
+          ]
+        }
+      },
+      "key_concerns": [
+        "Aircraft has above-average utilization for its age, indicating potential for increased maintenance requirements.",
+        "Operational exposure to polar and diverse weather environments increases complexity of operations."
+      ],
+      "recommendations": [
+        "Continue robust maintenance and aging aircraft inspections as per OEM and regulatory guidance.",
+        "Monitor operational data for emerging fatigue or wear trends due to high utilization.",
+        "Maintain stringent crew training and route planning, especially for high-latitude and meteorologically complex routes."
+      ],
+      "operational_summary": "The Boeing 777-300ER (N12345) operated by United Airlines demonstrates a moderate operational risk profile. While showing above-average utilization for its age, the aircraft benefits from a clean incident history and association with a reputable operator. Risk is primarily related to operational tempo and exposure to challenging flight domains, mitigated by a strong organizational safety culture and established maintenance programs."
+    },
+    "metadata": {
+      "agent_name": "Operational Risk Agent",
+      "timestamp": "2024-06-22T18:48:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-20T22:26:01.833154",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "risk_score": 36,
+      "risk_level": "MEDIUM",
+      "operational_findings": {
+        "flight_hours_assessment": {
+          "score": 45,
+          "total_hours": 45000,
+          "notes": "Aircraft has moderate to high utilization for its age (approx. 9 years), with 45000 hours indicating above-average use, though this is typical for long-haul widebodies in major fleets."
+        },
+        "cycles_assessment": {
+          "score": 30,
+          "total_cycles": 5300,
+          "notes": "Cycles are in line with typical international long-range operations; cycle count is lower relative to hours, which is expected for a long-haul aircraft."
+        },
+        "incident_history": {
+          "score": 15,
+          "incidents": [],
+          "severity": "None reported",
+          "notes": "No reported incidents or accidents involving this aircraft."
+        },
+        "operator_safety_record": {
+          "score": 25,
+          "rating": "Good",
+          "notes": "United Airlines maintains high safety standards, is IOSA certified, and generally has strong regulatory compliance and oversight."
+        },
+        "route_risk_profile": {
+          "score": 35,
+          "high_risk_routes": [],
+          "notes": "Operates mainly on North America-Asia and transatlantic routes. Occasional polar and weather-challenging flights, but no persistent service to conflict or high-risk geography."
+        },
+        "usage_patterns": {
+          "type": "passenger",
+          "risk_factors": [
+            "High aircraft utilization",
+            "Primarily international, long-haul flights",
+            "Exposure to diverse airport operations"
+          ]
+        }
+      },
+      "key_concerns": [
+        "Aircraft has above-average utilization for its age, indicating potential for increased maintenance requirements.",
+        "Operational exposure to polar and diverse weather environments increases complexity of operations."
+      ],
+      "recommendations": [
+        "Continue robust maintenance and aging aircraft inspections as per OEM and regulatory guidance.",
+        "Monitor operational data for emerging fatigue or wear trends due to high utilization.",
+        "Maintain stringent crew training and route planning, especially for high-latitude and meteorologically complex routes."
+      ],
+      "operational_summary": "The Boeing 777-300ER (N12345) operated by United Airlines demonstrates a moderate operational risk profile. While showing above-average utilization for its age, the aircraft benefits from a clean incident history and association with a reputable operator. Risk is primarily related to operational tempo and exposure to challenging flight domains, mitigated by a strong organizational safety culture and established maintenance programs."
+    },
+    "metadata": {
+      "agent_name": "Operational Risk Agent",
+      "timestamp": "2024-06-22T18:48:00Z"
+    }
+  },
+  "test_passed": true
+}

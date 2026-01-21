@@ -1,0 +1,53 @@
+{
+  "workflow_status": "complete",
+  "platform_name": "Insurance Underwriting Analysis Platform",
+  "created_at": "2026-01-20T00:00:00Z",
+  "agents_created": 6,
+  "manager_agent": {
+    "id": "6970008c1d92f5e2dd227ebb",
+    "name": "Underwriting Coordinator",
+    "type": "manager"
+  },
+  "sub_agents": [
+    {
+      "id": "696ffff9d6d0dcaec11157ff",
+      "name": "Technical Risk Agent",
+      "type": "sub-agent"
+    },
+    {
+      "id": "697000151d92f5e2dd227eb2",
+      "name": "Operational Risk Agent",
+      "type": "sub-agent"
+    },
+    {
+      "id": "69700034d6d0dcaec1115802",
+      "name": "Financial Exposure Agent",
+      "type": "sub-agent"
+    },
+    {
+      "id": "6970004e1d92f5e2dd227eb4",
+      "name": "Regulatory Compliance Agent",
+      "type": "sub-agent"
+    },
+    {
+      "id": "6970006ad6d0dcaec111580a",
+      "name": "Market Intelligence Agent",
+      "type": "sub-agent"
+    }
+  ],
+  "response_schemas_saved": [
+    "technical_risk_agent_response.json",
+    "operational_risk_agent_response.json",
+    "financial_exposure_agent_response.json",
+    "regulatory_compliance_agent_response.json",
+    "market_intelligence_agent_response.json",
+    "underwriting_coordinator_response.json"
+  ],
+  "steps_completed": {
+    "workflow_created": true,
+    "sub_agents_created": true,
+    "manager_agent_created": true,
+    "response_schemas_saved": true,
+    "workflow_json_updated": true
+  }
+}

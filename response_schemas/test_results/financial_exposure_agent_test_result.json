@@ -1,0 +1,85 @@
+{
+  "agent_name": "Financial Exposure Agent",
+  "agent_id": "69700034d6d0dcaec1115802",
+  "test_message": "{\"model\": \"Boeing 777-300ER\", \"registration\": \"N12345\", \"manufactureYear\": 2015, \"flightHours\": 45000, \"operator\": \"United Airlines\", \"usageType\": \"Passenger\"}",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-01-20T22:26:16.313918",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "risk_score": 63,
+      "risk_level": "MEDIUM",
+      "financial_findings": {
+        "market_valuation": {
+          "amount": 82500000,
+          "currency": "USD",
+          "confidence": "Medium-High",
+          "notes": "Market valuation reflects recent comparable transactions of 2015 Boeing 777-300ERs with similar usage and operator history. Aircraft depreciation offset by strong demand for widebody passenger jets post-pandemic."
+        },
+        "replacement_cost": {
+          "amount": 170000000,
+          "currency": "USD",
+          "notes": "Cost to replace with new 777-300ER, includes manufacturer lead time and associated price escalation due to inflation and supply constraints."
+        },
+        "liability_exposure": {
+          "hull_limit": 82500000,
+          "liability_limit": 500000000,
+          "total_exposure": 582500000,
+          "notes": "Standard airline passenger limits assumed. Large fleet operator may require higher third-party and passenger liability limits; exposure dominated by liability rather than hull value."
+        },
+        "loss_scenarios": [
+          {
+            "scenario": "Total hull loss due to accident",
+            "probability": "Low",
+            "estimated_loss": 82500000
+          },
+          {
+            "scenario": "Partial structural damage (hard landing)",
+            "probability": "Medium",
+            "estimated_loss": 16000000
+          },
+          {
+            "scenario": "Major liability claim (passenger incident)",
+            "probability": "Very Low",
+            "estimated_loss": 400000000
+          },
+          {
+            "scenario": "Ground collision (airport operation incident)",
+            "probability": "Medium",
+            "estimated_loss": 7000000
+          }
+        ],
+        "premium_adequacy": {
+          "recommended_premium": 2200000,
+          "rate_per_value": 0.027,
+          "adequacy_rating": "Adequate",
+          "notes": "Based on historical claims data, current market rates, and modeled scenarios; recommended premium ensures coverage of expected losses and reinsurance costs."
+        },
+        "reinsurance_considerations": {
+          "recommended": true,
+          "retention_limit": 30000000,
+          "notes": "Substantial liability and hull exposure warrant use of excess of loss reinsurance; suggested retention aligns with major airline reinsurance strategies for risk management."
+        }
+      },
+      "key_concerns": [
+        "High liability exposure compared to hull value",
+        "Potential increase in claim frequency due to high fleet utilization",
+        "Replacement cost significantly exceeds current market value"
+      ],
+      "recommendations": [
+        "Maintain high third-party and passenger liability limits",
+        "Consider annual appraisal for adjusting market value and insurance terms",
+        "Retain robust reinsurance with conservative retention levels",
+        "Perform loss prevention audits focused on ground operations and maintenance"
+      ],
+      "financial_summary": "The 2015 Boeing 777-300ER operated by United Airlines presents substantial financial exposure primarily through high third-party liability limits, with hull risk secondary. Current premiums and reinsurance structures are broadly adequate, but close monitoring of fleet utilization and claims trends is warranted to avoid adverse loss development. Stakeholders should focus on liability containment and regularly reassess insurable values as market conditions shift."
+    },
+    "metadata": {
+      "agent_name": "Financial Exposure Agent",
+      "timestamp": "2024-06-11T21:39:55Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"risk_score\": 63,\n    \"risk_level\": \"MEDIUM\",\n    \"financial_findings\": {\n      \"market_valuation\": {\n        \"amount\": 82500000,\n        \"currency\": \"USD\",\n        \"confidence\": \"Medium-High\",\n        \"notes\": \"Market valuation reflects recent comparable transactions of 2015 Boeing 777-300ERs with similar usage and operator history. Aircraft depreciation offset by strong demand for widebody passenger jets post-pandemic.\"\n      },\n      \"replacement_cost\": {\n        \"amount\": 170000000,\n        \"currency\": \"USD\",\n        \"notes\": \"Cost to replace with new 777-300ER, includes manufacturer lead time and associated price escalation due to inflation and supply constraints.\"\n      },\n      \"liability_exposure\": {\n        \"hull_limit\": 82500000,\n        \"liability_limit\": 500000000,\n        \"total_exposure\": 582500000,\n        \"notes\": \"Standard airline passenger limits assumed. Large fleet operator may require higher third-party and passenger liability limits; exposure dominated by liability rather than hull value.\"\n      },\n      \"loss_scenarios\": [\n        {\n          \"scenario\": \"Total hull loss due to accident\",\n          \"probability\": \"Low\",\n          \"estimated_loss\": 82500000\n        },\n        {\n          \"scenario\": \"Partial structural damage (hard landing)\",\n          \"probability\": \"Medium\",\n          \"estimated_loss\": 16000000\n        },\n        {\n          \"scenario\": \"Major liability claim (passenger incident)\",\n          \"probability\": \"Very Low\",\n          \"estimated_loss\": 400000000\n        },\n        {\n          \"scenario\": \"Ground collision (airport operation incident)\",\n          \"probability\": \"Medium\",\n          \"estimated_loss\": 7000000\n        }\n      ],\n      \"premium_adequacy\": {\n        \"recommended_premium\": 2200000,\n        \"rate_per_value\": 0.027,\n        \"adequacy_rating\": \"Adequate\",\n        \"notes\": \"Based on historical claims data, current market rates, and modeled scenarios; recommended premium ensures coverage of expected losses and reinsurance costs.\"\n      },\n      \"reinsurance_considerations\": {\n        \"recommended\": true,\n        \"retention_limit\": 30000000,\n        \"notes\": \"Substantial liability and hull exposure warrant use of excess of loss reinsurance; suggested retention aligns with major airline reinsurance strategies for risk management.\"\n      }\n    },\n    \"key_concerns\": [\n      \"High liability exposure compared to hull value\",\n      \"Potential increase in claim frequency due to high fleet utilization\",\n      \"Replacement cost significantly exceeds current market value\"\n    ],\n    \"recommendations\": [\n      \"Maintain high third-party and passenger liability limits\",\n      \"Consider annual appraisal for adjusting market value and insurance terms\",\n      \"Retain robust reinsurance with conservative retention levels\",\n      \"Perform loss prevention audits focused on ground operations and maintenance\"\n    ],\n    \"financial_summary\": \"The 2015 Boeing 777-300ER operated by United Airlines presents substantial financial exposure primarily through high third-party liability limits, with hull risk secondary. Current premiums and reinsurance structures are broadly adequate, but close monitoring of fleet utilization and claims trends is warranted to avoid adverse loss development. Stakeholders should focus on liability containment and regularly reassess insurable values as market conditions shift.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Financial Exposure Agent\",\n    \"timestamp\": \"2024-06-11T21:39:55Z\"\n  }\n}"
+}
